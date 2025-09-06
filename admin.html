@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Paneli - Besisat</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header>
+    <h1>Admin Paneli</h1>
+  </header>
+
+  <section class="login" id="loginSection">
+    <h2>Giriş Yap</h2>
+    <input type="password" id="adminPassword" placeholder="Şifre" />
+    <button onclick="login()">Giriş</button>
+  </section>
+
+  <section class="panel" id="adminPanel" style="display:none;">
+    <h2>İlanlar</h2>
+    <div id="adminListings"></div>
+
+    <h2>Yeni İlan Ekle</h2>
+    <form id="addListingForm">
+      <input type="text" id="title" placeholder="Başlık" required />
+      <input type="text" id="price" placeholder="Fiyat" required />
+      <input type="text" id="seller" placeholder="Satıcı" required />
+      <input type="text" id="image" placeholder="Resim URL" required />
+      <button type="submit">Ekle</button>
+    </form>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

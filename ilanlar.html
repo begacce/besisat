@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İlanlar - Besisat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Besisat</div>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="ilanlar.html">İlanlar</a>
+      <a href="profile.html">Profilim</a>
+      <a href="login.html">Giriş</a>
+      <a href="register.html">Kayıt</a>
+    </nav>
+  </header>
+
+  <section class="filters">
+    <input type="text" id="searchInput" placeholder="Hayvan ara..." />
+    <select id="typeFilter">
+      <option value="">Tüm Türler</option>
+      <option value="İnek">İnek</option>
+      <option value="Koyun">Koyun</option>
+      <option value="Dana">Dana</option>
+    </select>
+    <button id="nearbyBtn" class="btn">Yakınımdaki İlanlar</button>
+  </section>
+
+  <section class="listings" id="listings"></section>
+
+  <footer>
+    <p>📧 info@besisat.com | 📍 İstanbul, Türkiye</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
